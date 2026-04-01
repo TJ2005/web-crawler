@@ -1,0 +1,22 @@
+# Ignore everything by default
+*
+
+# Keep this file tracked
+!.gitignore
+
+# Keep only core source/dependency manifests
+!main.js
+!package.json
+!package-lock.json
+
+# Keep integral artifacts (if present)
+!integral/
+!integral/**
+
+# Explicitly ignore generated crawl/site captures
+example.com/
+node_modules/
+nakedcity_extracted/
+svelte_footer_repo_extracted/
+www.nakedcityfilms.com-/
+www.shopify.com-editions-winter2026/
